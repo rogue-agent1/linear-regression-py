@@ -1,0 +1,1 @@
+# linear-regression-py\n\nZero-dependency Python CLI.\n\n```bash\npython3 linear_regression.py\n```\n
